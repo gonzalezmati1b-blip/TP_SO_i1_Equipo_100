@@ -8,5 +8,5 @@ e-¿Cuál es la mejor forma de comunicarse entre ustedes dentro de github?
 
 ---------RESPUESTAS-----------
 
-a- Si, ALFA puede ver los datos que cargaron los demás
-b- Si, si ALFA agregar archivos los demas integrantes lo pueden ver
+a- Si, ALFA puede ver los datos que cargaron los demás.
+b- Si, si ALFA agregar archivos los demas integrantes lo pueden ver.
